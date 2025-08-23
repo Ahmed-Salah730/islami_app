@@ -3,6 +3,8 @@ import 'package:introduction_screen/introduction_screen.dart';
 import 'package:islami_app/ui/home/home_screen.dart';
 import 'package:islami_app/utils/app_colors/app_colors.dart';
 
+import '../../utils/image_paths/image_paths.dart';
+
 class IntroScreen extends StatelessWidget {
   const IntroScreen({super.key});
 
@@ -24,14 +26,14 @@ class IntroScreen extends StatelessWidget {
         PageViewModel(
           titleWidget: Column(
             children: [
-              Image.asset("assets/images/islami_header.png"),
+              Image.asset(ImagePaths.islamiHeader),
               SizedBox(height: 40),
             ],
           ),
 
           bodyWidget: Column(
             children: [
-              Image.asset("assets/images/marhaba.png"),
+              Image.asset(ImagePaths.marhaba),
               SizedBox(height: 20),
               Text(
                 "Welcome To Islami App",
@@ -43,12 +45,12 @@ class IntroScreen extends StatelessWidget {
 
         PageViewModel(
           titleWidget: Column(
-            children: [Image.asset("assets/images/islami_header.png")],
+            children: [Image.asset(ImagePaths.islamiHeader)],
           ),
 
           bodyWidget: Column(
             children: [
-              Image.asset("assets/images/mosque.png"),
+              Image.asset(ImagePaths.mosque, height: screenHeight * 0.4,),
               SizedBox(height: 20),
               Text(
                 "welcome to Islami",
@@ -65,14 +67,14 @@ class IntroScreen extends StatelessWidget {
 
         PageViewModel(
           titleWidget: Column(
-            children: [Image.asset("assets/images/islami_header.png")],
+            children: [Image.asset(ImagePaths.islamiHeader)],
           ),
 
           bodyWidget: Column(
             children: [
               Image.asset(
-                "assets/images/quran_intro.png",
-                height: screenHeight * 0.45,
+                ImagePaths.mushaf,
+                height: screenHeight * 0.4,
               ),
               SizedBox(height: 40),
               Text(
@@ -90,12 +92,12 @@ class IntroScreen extends StatelessWidget {
 
         PageViewModel(
           titleWidget: Column(
-            children: [Image.asset("assets/images/islami_header.png")],
+            children: [Image.asset(ImagePaths.islamiHeader)],
           ),
 
           bodyWidget: Column(
             children: [
-              Image.asset("assets/images/doaa.png", height: screenHeight * 0.4),
+              Image.asset(ImagePaths.doaa, height: screenHeight * 0.35),
               SizedBox(height: 40),
               Text(
                 "Bearish",
@@ -113,14 +115,14 @@ class IntroScreen extends StatelessWidget {
         PageViewModel(
           titleWidget: Column(
             children: [
-              Image.asset("assets/images/islami_header.png"),
+              Image.asset(ImagePaths.islamiHeader),
               SizedBox(height: 20),
             ],
           ),
 
           bodyWidget: Column(
             children: [
-              Image.asset("assets/images/mic.png", height: screenHeight * 0.4),
+              Image.asset(ImagePaths.mic, height: screenHeight * 0.35),
               SizedBox(height: 30),
               Text(
                 "Holy Quran Radio",
