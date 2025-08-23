@@ -6,7 +6,7 @@ class AppTheme extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Theme(
-      data: ThemeData(scaffoldBackgroundColor: Colors.transparent),
+      data: ThemeData(scaffoldBackgroundColor: Colors.white),
       child: Container(),
     );
   }
