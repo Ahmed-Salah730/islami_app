@@ -1,13 +1,7 @@
 import 'package:flutter/material.dart';
 
-class AppTheme extends StatelessWidget {
-  const AppTheme({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Theme(
-      data: ThemeData(scaffoldBackgroundColor: Colors.transparent),
-      child: Container(),
-    );
-  }
+class AppTheme {
+  static final ThemeData darkTheme = ThemeData(
+    scaffoldBackgroundColor: Colors.transparent,
+  );
 }
