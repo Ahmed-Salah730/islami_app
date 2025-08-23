@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:islami_app/ui/home/home_screen.dart';
-import 'package:flutter_native_splash/flutter_native_splash.dart';
+import 'package:islami_app/ui/intro_screen/intro_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,9 +14,12 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
 
-      initialRoute: HomeScreen.routeName,
+      initialRoute: IntroScreen.routeName,
 
-      routes: {HomeScreen.routeName: (_) => HomeScreen()},
+      routes: {
+        HomeScreen.routeName: (_) => HomeScreen(),
+        IntroScreen.routeName: (_) => IntroScreen(),
+      },
 
       theme: ThemeData(scaffoldBackgroundColor: Colors.transparent),
 
